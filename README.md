@@ -42,6 +42,33 @@ The project includes an interactive Power BI report.
 - KPI Reporting
 - Dashboard Development
 
+
+---
+
+## 📸 Dashboard Preview
+
+### 1. Executive Sales Dashboard
+
+![Executive Dashboard](executive-dashboard.png)
+
+### 2. Customer & Lead Analytics
+
+![Customer Analytics](customer-analytics.png)
+
+### 3. Inventory & Profitability
+
+![Inventory Analysis](inventory-analysis.png)
+
+---
+
+## 📥 How to Explore
+
+1. Download the `final_project.pbix` file.
+2. Open it using Microsoft Power BI Desktop.
+3. Explore the interactive report pages.
+
+
+
 ## 👨‍💻 Author
 
 **Kirupa**
