@@ -68,6 +68,26 @@ The project includes an interactive Power BI report.
 3. Explore the interactive report pages.
 
 
+## 🎯 Business Value
+
+This dashboard helps users explore:
+
+- Sales performance and revenue trends.
+- Customer and lead conversion patterns.
+- Vehicle inventory and stock performance.
+- Profitability across showroom operations.
+- Key performance indicators for business monitoring.
+
+## 🚀 Future Improvements
+
+- Add more interactive analytical views.
+- Improve drill-through reporting.
+- Expand sales and customer trend analysis.
+- Enhance dashboard usability.
+
+
+
+
 
 ## 👨‍💻 Author
 
